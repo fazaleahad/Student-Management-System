@@ -29,7 +29,7 @@ A simple Student Management System developed using Python. This project is desig
 4. Run the Python file:
 
 ```bash
-python student.py
+python StudentManagementSystem.py
 ```
 
 ## Purpose
