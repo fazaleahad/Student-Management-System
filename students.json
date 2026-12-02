@@ -1,0 +1,98 @@
+[
+    {
+        "name": "Fazal E Ahad",
+        "rollno": 1530,
+        "dept": "Coputer Science",
+        "marks": 88.0
+    },
+    {
+        "name": "Fazal E Moiz",
+        "rollno": 983,
+        "dept": "Civil Engineering",
+        "marks": 78.0
+    },
+    {
+        "name": "Muhammad Talha",
+        "rollno": 2683,
+        "dept": "MBBS",
+        "marks": 97.0
+    },
+    {
+        "name": "Fazal E Mujeeb",
+        "rollno": 4900,
+        "dept": "Islamiat & Arabic",
+        "marks": 74.0
+    },
+    {
+        "name": "Warda ",
+        "rollno": 4022,
+        "dept": "English",
+        "marks": 87.0
+    },
+    {
+        "name": "Aneesa",
+        "rollno": 202,
+        "dept": "Islamiat & Arabic",
+        "marks": 90.0
+    },
+    {
+        "name": "Ayesha",
+        "rollno": 9203,
+        "dept": "Arts",
+        "marks": 66.0
+    },
+    {
+        "name": "Ateeqa",
+        "rollno": 2083,
+        "dept": "Psycology",
+        "marks": 90.0
+    },
+    {
+        "name": "Wajeeha Khan",
+        "rollno": 7368,
+        "dept": "MBBS",
+        "marks": 96.0
+    },
+    {
+        "name": "Bareera",
+        "rollno": 7333,
+        "dept": "International Relation",
+        "marks": 81.0
+    },
+    {
+        "name": "Shayan",
+        "rollno": 211,
+        "dept": "Computer Science",
+        "marks": 78.0
+    },
+    {
+        "name": "Anas Khan",
+        "rollno": 9400,
+        "dept": "Computer Science",
+        "marks": 90.0
+    },
+    {
+        "name": "Irfan Ullah",
+        "rollno": 4903,
+        "dept": "Artificial Inteligence",
+        "marks": 73.0
+    },
+    {
+        "name": "Muskan",
+        "rollno": 9090,
+        "dept": "BBA",
+        "marks": 94.0
+    },
+    {
+        "name": "Ahad",
+        "rollno": 4565,
+        "dept": "cs",
+        "marks": 45.0
+    },
+    {
+        "name": "wajeha",
+        "rollno": 345,
+        "dept": "mbbs",
+        "marks": 8.0
+    }
+]
